@@ -7,3 +7,5 @@ Start this proyect:
 Deploy:
 
 `ionic cordova build browser`
+
+luego seguir por [aquí](https://www.joshmorony.com/hosting-an-ionic-pwa-with-firebase-hosting/)
